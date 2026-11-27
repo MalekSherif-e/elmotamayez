@@ -747,3 +747,5 @@ footer p{
 .product-btn.wa-btn{margin-top:10px;background:#1faa59}
 .product-btn.wa-btn:hover{background:#25d366}
 @media(max-width:768px){.product-thumb{height:150px;font-size:56px}}
+
+.product-thumb{background:#fff!important;padding:0}.product-thumb img{width:100%;height:100%;object-fit:contain;display:block}

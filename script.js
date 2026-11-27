@@ -28,7 +28,7 @@ function displayProducts(productList){
 
         <div class="product-card">
 
-            <div class="product-thumb"><i class="fa-solid ${product.icon}"></i></div>
+            <div class="product-thumb"><img src="${product.image}" alt="${product.name}" loading="lazy"></div>
 
             <div class="product-info">
 
