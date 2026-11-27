@@ -740,3 +740,10 @@ footer p{
 }
 
 /* END */
+
+/* product thumbs (icon cards) */
+.product-thumb{height:200px;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 40%,#2a0a0a,#0f0f0f 70%);color:#e10600;font-size:72px;transition:.35s}
+.product-card:hover .product-thumb{transform:scale(1.04)}
+.product-btn.wa-btn{margin-top:10px;background:#1faa59}
+.product-btn.wa-btn:hover{background:#25d366}
+@media(max-width:768px){.product-thumb{height:150px;font-size:56px}}

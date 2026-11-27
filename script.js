@@ -28,7 +28,7 @@ function displayProducts(productList){
 
         <div class="product-card">
 
-            <img src="${product.image}" alt="${product.name}">
+            <div class="product-thumb"><i class="fa-solid ${product.icon}"></i></div>
 
             <div class="product-info">
 
@@ -42,7 +42,9 @@ function displayProducts(productList){
 
     عرض التفاصيل
 
-</a>       
+</a>
+
+                <a href="https://wa.me/201000223965?text=${encodeURIComponent('مرحبًا، أريد الاستفسار عن ' + product.name)}" target="_blank" class="product-btn wa-btn"><i class="fa-brands fa-whatsapp"></i> اطلب عبر واتساب</a>
 
             </div>
 
